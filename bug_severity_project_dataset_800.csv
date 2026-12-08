@@ -1,0 +1,801 @@
+bug_id,bug_description,severity
+10168,Text color is slightly inconsistent in the reports section,Low
+10597,Records are duplicated when the user submits the form twice,High
+10139,Non-critical formatting issue is visible in the admin section,Low
+10336,The navigation dropdown intermittently fails to open,Medium
+10610,Application crashes during file processing and loses unsaved data,Critical
+10688,Production service becomes unavailable after submitting the request,Critical
+10327,The save filter does not refresh immediately,Medium
+10729,Database connection failure prevents the application from starting,Critical
+10636,Production service becomes unavailable after submitting the request,Critical
+10385,Notification is displayed with a significant delay after the action,Medium
+10185,Tooltip is not aligned correctly near the settings button,Low
+10543,Application displays an incorrect account balance,High
+10171,Text color is slightly inconsistent in the reports section,Low
+10765,System becomes completely unresponsive when the navigation service starts,Critical
+10159,A small visual gap appears below the login field,Low
+10085,Minor UI padding issue appears on the home screen,Low
+10210,The account page takes several seconds to load,Medium
+10115,Tooltip is not aligned correctly near the save button,Low
+10305,Search results appear after a noticeable delay,Medium
+10454,API returns an incorrect response for valid requests,High
+10086,Minor alignment issue appears on the reports page,Low
+10793,Application crashes during file processing and loses unsaved data,Critical
+10232,The navigation dropdown intermittently fails to open,Medium
+10749,System becomes completely unresponsive when the submit service starts,Critical
+10209,Session occasionally expires while navigating between pages,Medium
+10800,System crashes when processing a large transaction,Critical
+10029,Icon position is slightly incorrect in the profile menu,Low
+10022,Icon position is slightly incorrect in the login menu,Low
+10683,System crashes when processing a large transaction,Critical
+10786,Database connection failure prevents the application from starting,Critical
+10364,Export operation takes longer than expected for normal data,Medium
+10258,Search results appear after a noticeable delay,Medium
+10004,Small spacing problem is visible between save and panel,Low
+10468,User is unable to save changes made to the profile,High
+10348,The navigation filter does not refresh immediately,Medium
+10469,Records are duplicated when the user submits the form twice,High
+10070,Minor alignment issue appears on the profile page,Low
+10691,Application crashes immediately when opening the dashboard page,Critical
+10776,Database connection failure prevents the application from starting,Critical
+10030,Small spacing problem is visible between save and panel,Low
+10760,Authentication failure allows access to protected account data,Critical
+10435,User cannot reset the password using the registered email,High
+10661,Payment is completed but the application loses the transaction record,Critical
+10467,Uploaded file is rejected even though it has a supported format,High
+10052,Tooltip is not aligned correctly near the download button,Low
+10424,User cannot reset the password using the registered email,High
+10181,Minor font size mismatch appears in the profile screen,Low
+10222,Export operation takes longer than expected for normal data,Medium
+10632,Application crashes immediately when opening the profile page,Critical
+10127,Non-critical formatting issue is visible in the admin section,Low
+10155,Non-critical formatting issue is visible in the payment section,Low
+10215,Notification is displayed with a significant delay after the action,Medium
+10445,Uploaded file is rejected even though it has a supported format,High
+10774,Authentication failure allows access to protected account data,Critical
+10594,Uploaded file is rejected even though it has a supported format,High
+10102,A small visual gap appears below the search field,Low
+10630,Authentication failure allows access to protected account data,Critical
+10697,Payment is completed but the application loses the transaction record,Critical
+10715,Security vulnerability exposes sensitive user information,Critical
+10485,User is unable to save changes made to the profile,High
+10476,User is unable to save changes made to the profile,High
+10449,Search returns incorrect results for valid keywords,High
+10705,Production service becomes unavailable after submitting the request,Critical
+10143,Small spacing problem is visible between login and link,Low
+10072,Tooltip is not aligned correctly near the settings button,Low
+10323,Search results appear after a noticeable delay,Medium
+10392,Dashboard widgets load slowly after user login,Medium
+10051,Icon position is slightly incorrect in the payment menu,Low
+10707,System crashes when processing a large transaction,Critical
+10081,Non-critical formatting issue is visible in the dashboard section,Low
+10725,Critical server error causes the entire dashboard to become unavailable,Critical
+10276,Dashboard widgets load slowly after user login,Medium
+10180,Text color is slightly inconsistent in the account section,Low
+10227,Export operation takes longer than expected for normal data,Medium
+10310,Dashboard widgets load slowly after user login,Medium
+10593,Application displays an incorrect account balance,High
+10660,System becomes completely unresponsive when the payment service starts,Critical
+10662,Application crashes immediately when opening the checkout page,Critical
+10753,Database connection failure prevents the application from starting,Critical
+10066,Placeholder text is not centered properly in the upload field,Low
+10083,Minor alignment issue appears on the reports page,Low
+10394,Session occasionally expires while navigating between pages,Medium
+10602,Security vulnerability exposes sensitive user information,Critical
+10402,Login button becomes unresponsive after entering valid credentials,High
+10196,Small spacing problem is visible between download and button,Low
+10702,Critical server error causes the entire dashboard to become unavailable,Critical
+10440,Checkout fails when the user submits a valid payment request,High
+10701,System crashes when processing a large transaction,Critical
+10176,Tooltip is not aligned correctly near the navigation button,Low
+10338,Dashboard widgets load slowly after user login,Medium
+10183,Small spacing problem is visible between upload and icon,Low
+10112,Placeholder text is not centered properly in the profile field,Low
+10782,Payment is completed but the application loses the transaction record,Critical
+10451,User cannot reset the password using the registered email,High
+10135,Icon position is slightly incorrect in the login menu,Low
+10011,Minor font size mismatch appears in the dashboard screen,Low
+10388,Some records are displayed only after refreshing the page,Medium
+10386,Some records are displayed only after refreshing the page,Medium
+10491,Uploaded file is rejected even though it has a supported format,High
+10669,Payment is completed but the application loses the transaction record,Critical
+10612,Authentication failure allows access to protected account data,Critical
+10771,Database connection failure prevents the application from starting,Critical
+10517,Login button becomes unresponsive after entering valid credentials,High
+10078,Minor alignment issue appears on the admin page,Low
+10757,System becomes completely unresponsive when the profile service starts,Critical
+10342,The account page takes several seconds to load,Medium
+10751,Payment is completed but the application loses the transaction record,Critical
+10318,Session occasionally expires while navigating between pages,Medium
+10458,Uploaded file is rejected even though it has a supported format,High
+10101,Minor UI padding issue appears on the login screen,Low
+10401,Important form data disappears after clicking the submit button,High
+10133,Minor font size mismatch appears in the payment screen,Low
+10584,Important form data disappears after clicking the submit button,High
+10297,The login dropdown intermittently fails to open,Medium
+10038,Placeholder text is not centered properly in the navigation field,Low
+10017,Minor font size mismatch appears in the login screen,Low
+10743,Application crashes immediately when opening the home page,Critical
+10125,Text color is slightly inconsistent in the admin section,Low
+10634,Payment is completed but the application loses the transaction record,Critical
+10519,User is unable to save changes made to the profile,High
+10105,Tooltip is not aligned correctly near the navigation button,Low
+10732,Application crashes during file processing and loses unsaved data,Critical
+10723,Application crashes immediately when opening the admin page,Critical
+10206,Some records are displayed only after refreshing the page,Medium
+10333,The search filter does not refresh immediately,Medium
+10300,Notification is displayed with a significant delay after the action,Medium
+10360,The login page takes several seconds to load,Medium
+10375,Dashboard widgets load slowly after user login,Medium
+10278,Notification is displayed with a significant delay after the action,Medium
+10620,Authentication failure allows access to protected account data,Critical
+10253,Application response becomes slow when loading the admin section,Medium
+10205,Application response becomes slow when loading the account section,Medium
+10079,Minor UI padding issue appears on the settings screen,Low
+10433,API returns an incorrect response for valid requests,High
+10090,Text color is slightly inconsistent in the login section,Low
+10769,System becomes completely unresponsive when the save service starts,Critical
+10290,Notification is displayed with a significant delay after the action,Medium
+10362,Session occasionally expires while navigating between pages,Medium
+10724,System becomes completely unresponsive when the download service starts,Critical
+10340,Application response becomes slow when loading the login section,Medium
+10720,System becomes completely unresponsive when the download service starts,Critical
+10100,Icon position is slightly incorrect in the home menu,Low
+10719,Application crashes during file processing and loses unsaved data,Critical
+10711,Critical server error causes the entire dashboard to become unavailable,Critical
+10641,Payment is completed but the application loses the transaction record,Critical
+10359,Application response becomes slow when loading the reports section,Medium
+10633,Critical server error causes the entire dashboard to become unavailable,Critical
+10650,Payment is completed but the application loses the transaction record,Critical
+10270,The download dropdown intermittently fails to open,Medium
+10746,Database connection failure prevents the application from starting,Critical
+10097,Icon position is slightly incorrect in the dashboard menu,Low
+10121,Minor alignment issue appears on the admin page,Low
+10061,Text color is slightly inconsistent in the home section,Low
+10299,Export operation takes longer than expected for normal data,Medium
+10279,Search results appear after a noticeable delay,Medium
+10057,Minor alignment issue appears on the admin page,Low
+10249,Search results appear after a noticeable delay,Medium
+10437,User cannot reset the password using the registered email,High
+10558,User cannot reset the password using the registered email,High
+10731,Database connection failure prevents the application from starting,Critical
+10246,Dashboard widgets load slowly after user login,Medium
+10289,Notification is displayed with a significant delay after the action,Medium
+10614,Security vulnerability exposes sensitive user information,Critical
+10053,Non-critical formatting issue is visible in the dashboard section,Low
+10775,System crashes when processing a large transaction,Critical
+10145,Minor alignment issue appears on the reports page,Low
+10291,Some records are displayed only after refreshing the page,Medium
+10455,Important form data disappears after clicking the submit button,High
+10414,Records are duplicated when the user submits the form twice,High
+10384,Notification is displayed with a significant delay after the action,Medium
+10687,Production service becomes unavailable after submitting the request,Critical
+10478,User is unable to save changes made to the profile,High
+10294,Search results appear after a noticeable delay,Medium
+10459,Login button becomes unresponsive after entering valid credentials,High
+10134,Text color is slightly inconsistent in the dashboard section,Low
+10791,System crashes when processing a large transaction,Critical
+10509,Search returns incorrect results for valid keywords,High
+10497,Records are duplicated when the user submits the form twice,High
+10513,Search returns incorrect results for valid keywords,High
+10460,Uploaded file is rejected even though it has a supported format,High
+10074,Minor UI padding issue appears on the login screen,Low
+10570,User cannot reset the password using the registered email,High
+10653,Payment is completed but the application loses the transaction record,Critical
+10631,System becomes completely unresponsive when the download service starts,Critical
+10162,A small visual gap appears below the settings field,Low
+10596,Application displays an incorrect account balance,High
+10098,Non-critical formatting issue is visible in the admin section,Low
+10303,Notification is displayed with a significant delay after the action,Medium
+10690,Database connection failure prevents the application from starting,Critical
+10551,Login button becomes unresponsive after entering valid credentials,High
+10160,A small visual gap appears below the profile field,Low
+10173,Small spacing problem is visible between download and dropdown,Low
+10214,Export operation takes longer than expected for normal data,Medium
+10766,System becomes completely unresponsive when the search service starts,Critical
+10790,System crashes when processing a large transaction,Critical
+10275,Search results appear after a noticeable delay,Medium
+10463,User is unable to save changes made to the profile,High
+10695,Application crashes immediately when opening the home page,Critical
+10365,Some records are displayed only after refreshing the page,Medium
+10423,User is unable to save changes made to the profile,High
+10778,Application crashes during file processing and loses unsaved data,Critical
+10516,API returns an incorrect response for valid requests,High
+10499,User cannot reset the password using the registered email,High
+10035,Icon position is slightly incorrect in the profile menu,Low
+10284,The search filter does not refresh immediately,Medium
+10785,Production service becomes unavailable after submitting the request,Critical
+10334,Dashboard widgets load slowly after user login,Medium
+10710,Application crashes immediately when opening the payment page,Critical
+10520,Records are duplicated when the user submits the form twice,High
+10239,Dashboard widgets load slowly after user login,Medium
+10436,Checkout fails when the user submits a valid payment request,High
+10651,Database connection failure prevents the application from starting,Critical
+10054,Minor font size mismatch appears in the admin screen,Low
+10562,User cannot reset the password using the registered email,High
+10091,Minor font size mismatch appears in the checkout screen,Low
+10578,Checkout fails when the user submits a valid payment request,High
+10138,Tooltip is not aligned correctly near the profile button,Low
+10254,Notification is displayed with a significant delay after the action,Medium
+10668,Authentication failure allows access to protected account data,Critical
+10502,Uploaded file is rejected even though it has a supported format,High
+10087,Placeholder text is not centered properly in the save field,Low
+10483,Checkout fails when the user submits a valid payment request,High
+10096,Icon position is slightly incorrect in the admin menu,Low
+10285,The upload dropdown intermittently fails to open,Medium
+10179,Text color is slightly inconsistent in the home section,Low
+10382,Notification is displayed with a significant delay after the action,Medium
+10494,Login button becomes unresponsive after entering valid credentials,High
+10231,The payment filter does not refresh immediately,Medium
+10526,Important form data disappears after clicking the submit button,High
+10225,Search results appear after a noticeable delay,Medium
+10561,Important form data disappears after clicking the submit button,High
+10407,User is unable to save changes made to the profile,High
+10740,Database connection failure prevents the application from starting,Critical
+10233,Search results appear after a noticeable delay,Medium
+10427,Application displays an incorrect account balance,High
+10229,Dashboard widgets load slowly after user login,Medium
+10784,Critical server error causes the entire dashboard to become unavailable,Critical
+10538,API returns an incorrect response for valid requests,High
+10261,Session occasionally expires while navigating between pages,Medium
+10064,Minor font size mismatch appears in the payment screen,Low
+10525,Login button becomes unresponsive after entering valid credentials,High
+10788,Security vulnerability exposes sensitive user information,Critical
+10063,Minor UI padding issue appears on the profile screen,Low
+10190,Small spacing problem is visible between navigation and label,Low
+10470,API returns an incorrect response for valid requests,High
+10316,Application response becomes slow when loading the account section,Medium
+10088,Minor font size mismatch appears in the settings screen,Low
+10490,API returns an incorrect response for valid requests,High
+10031,Text color is slightly inconsistent in the profile section,Low
+10311,Export operation takes longer than expected for normal data,Medium
+10700,Application crashes during file processing and loses unsaved data,Critical
+10542,User cannot reset the password using the registered email,High
+10110,Minor font size mismatch appears in the admin screen,Low
+10505,Search returns incorrect results for valid keywords,High
+10464,API returns an incorrect response for valid requests,High
+10288,Notification is displayed with a significant delay after the action,Medium
+10531,Login button becomes unresponsive after entering valid credentials,High
+10319,Dashboard widgets load slowly after user login,Medium
+10674,Production service becomes unavailable after submitting the request,Critical
+10204,Notification is displayed with a significant delay after the action,Medium
+10014,Icon position is slightly incorrect in the account menu,Low
+10475,Checkout fails when the user submits a valid payment request,High
+10510,User cannot reset the password using the registered email,High
+10026,Small spacing problem is visible between settings and field,Low
+10713,Security vulnerability exposes sensitive user information,Critical
+10772,System becomes completely unresponsive when the submit service starts,Critical
+10501,User cannot reset the password using the registered email,High
+10042,Icon position is slightly incorrect in the dashboard menu,Low
+10763,Application crashes during file processing and loses unsaved data,Critical
+10230,The search filter does not refresh immediately,Medium
+10282,Search results appear after a noticeable delay,Medium
+10496,User cannot reset the password using the registered email,High
+10344,The search dropdown intermittently fails to open,Medium
+10675,Production service becomes unavailable after submitting the request,Critical
+10262,Application response becomes slow when loading the home section,Medium
+10024,Small spacing problem is visible between submit and label,Low
+10373,Search results appear after a noticeable delay,Medium
+10557,Application displays an incorrect account balance,High
+10390,Some records are displayed only after refreshing the page,Medium
+10571,Uploaded file is rejected even though it has a supported format,High
+10604,System crashes when processing a large transaction,Critical
+10761,Payment is completed but the application loses the transaction record,Critical
+10461,User is unable to save changes made to the profile,High
+10156,Small spacing problem is visible between login and panel,Low
+10366,The navigation dropdown intermittently fails to open,Medium
+10237,Export operation takes longer than expected for normal data,Medium
+10326,The reports page takes several seconds to load,Medium
+10689,Payment is completed but the application loses the transaction record,Critical
+10573,User cannot reset the password using the registered email,High
+10465,Login button becomes unresponsive after entering valid credentials,High
+10119,Minor UI padding issue appears on the checkout screen,Low
+10608,Database connection failure prevents the application from starting,Critical
+10191,Minor UI padding issue appears on the checkout screen,Low
+10264,Export operation takes longer than expected for normal data,Medium
+10498,Search returns incorrect results for valid keywords,High
+10681,Payment is completed but the application loses the transaction record,Critical
+10643,Security vulnerability exposes sensitive user information,Critical
+10313,Session occasionally expires while navigating between pages,Medium
+10486,API returns an incorrect response for valid requests,High
+10626,System becomes completely unresponsive when the navigation service starts,Critical
+10738,Payment is completed but the application loses the transaction record,Critical
+10745,Critical server error causes the entire dashboard to become unavailable,Critical
+10274,Application response becomes slow when loading the reports section,Medium
+10358,The search dropdown intermittently fails to open,Medium
+10422,Uploaded file is rejected even though it has a supported format,High
+10199,A small visual gap appears below the submit field,Low
+10418,User is unable to save changes made to the profile,High
+10322,The submit filter does not refresh immediately,Medium
+10527,Uploaded file is rejected even though it has a supported format,High
+10250,Dashboard widgets load slowly after user login,Medium
+10357,Session occasionally expires while navigating between pages,Medium
+10613,Application crashes during file processing and loses unsaved data,Critical
+10369,Notification is displayed with a significant delay after the action,Medium
+10755,System crashes when processing a large transaction,Critical
+10404,Application displays an incorrect account balance,High
+10140,Minor font size mismatch appears in the profile screen,Low
+10347,Some records are displayed only after refreshing the page,Medium
+10430,Login button becomes unresponsive after entering valid credentials,High
+10023,Placeholder text is not centered properly in the submit field,Low
+10001,Small spacing problem is visible between download and icon,Low
+10354,Session occasionally expires while navigating between pages,Medium
+10056,Minor UI padding issue appears on the checkout screen,Low
+10164,Minor font size mismatch appears in the home screen,Low
+10146,A small visual gap appears below the submit field,Low
+10609,Application crashes during file processing and loses unsaved data,Critical
+10309,Search results appear after a noticeable delay,Medium
+10158,Icon position is slightly incorrect in the reports menu,Low
+10312,Application response becomes slow when loading the admin section,Medium
+10508,Important form data disappears after clicking the submit button,High
+10152,Icon position is slightly incorrect in the home menu,Low
+10103,Tooltip is not aligned correctly near the search button,Low
+10325,Dashboard widgets load slowly after user login,Medium
+10685,Application crashes immediately when opening the home page,Critical
+10569,User is unable to save changes made to the profile,High
+10157,Minor font size mismatch appears in the reports screen,Low
+10667,Authentication failure allows access to protected account data,Critical
+10582,User is unable to save changes made to the profile,High
+10534,Checkout fails when the user submits a valid payment request,High
+10355,Export operation takes longer than expected for normal data,Medium
+10425,Checkout fails when the user submits a valid payment request,High
+10028,Tooltip is not aligned correctly near the submit button,Low
+10177,Non-critical formatting issue is visible in the profile section,Low
+10664,Security vulnerability exposes sensitive user information,Critical
+10549,API returns an incorrect response for valid requests,High
+10779,Production service becomes unavailable after submitting the request,Critical
+10142,A small visual gap appears below the navigation field,Low
+10568,Checkout fails when the user submits a valid payment request,High
+10752,System crashes when processing a large transaction,Critical
+10438,API returns an incorrect response for valid requests,High
+10043,Tooltip is not aligned correctly near the navigation button,Low
+10304,The login dropdown intermittently fails to open,Medium
+10286,Some records are displayed only after refreshing the page,Medium
+10228,Some records are displayed only after refreshing the page,Medium
+10352,The download dropdown intermittently fails to open,Medium
+10682,Production service becomes unavailable after submitting the request,Critical
+10301,The upload filter does not refresh immediately,Medium
+10546,Checkout fails when the user submits a valid payment request,High
+10280,Some records are displayed only after refreshing the page,Medium
+10577,Search returns incorrect results for valid keywords,High
+10503,Uploaded file is rejected even though it has a supported format,High
+10627,Payment is completed but the application loses the transaction record,Critical
+10260,The upload filter does not refresh immediately,Medium
+10410,Search returns incorrect results for valid keywords,High
+10266,Session occasionally expires while navigating between pages,Medium
+10073,Minor alignment issue appears on the login page,Low
+10195,Tooltip is not aligned correctly near the submit button,Low
+10535,API returns an incorrect response for valid requests,High
+10576,API returns an incorrect response for valid requests,High
+10721,Authentication failure allows access to protected account data,Critical
+10579,Search returns incorrect results for valid keywords,High
+10126,A small visual gap appears below the save field,Low
+10154,Placeholder text is not centered properly in the download field,Low
+10015,A small visual gap appears below the profile field,Low
+10629,Critical server error causes the entire dashboard to become unavailable,Critical
+10428,API returns an incorrect response for valid requests,High
+10545,User is unable to save changes made to the profile,High
+10331,The save filter does not refresh immediately,Medium
+10471,Records are duplicated when the user submits the form twice,High
+10735,System crashes when processing a large transaction,Critical
+10374,Export operation takes longer than expected for normal data,Medium
+10677,Application crashes immediately when opening the settings page,Critical
+10076,Placeholder text is not centered properly in the submit field,Low
+10211,Dashboard widgets load slowly after user login,Medium
+10706,Payment is completed but the application loses the transaction record,Critical
+10163,Minor UI padding issue appears on the checkout screen,Low
+10335,The profile filter does not refresh immediately,Medium
+10147,Minor alignment issue appears on the reports page,Low
+10619,Production service becomes unavailable after submitting the request,Critical
+10796,Critical server error causes the entire dashboard to become unavailable,Critical
+10442,Records are duplicated when the user submits the form twice,High
+10039,Tooltip is not aligned correctly near the login button,Low
+10750,Payment is completed but the application loses the transaction record,Critical
+10269,Application response becomes slow when loading the settings section,Medium
+10611,Database connection failure prevents the application from starting,Critical
+10129,Minor font size mismatch appears in the payment screen,Low
+10293,Search results appear after a noticeable delay,Medium
+10756,Application crashes immediately when opening the profile page,Critical
+10099,Placeholder text is not centered properly in the submit field,Low
+10302,Dashboard widgets load slowly after user login,Medium
+10106,Placeholder text is not centered properly in the submit field,Low
+10306,Search results appear after a noticeable delay,Medium
+10341,Dashboard widgets load slowly after user login,Medium
+10563,Uploaded file is rejected even though it has a supported format,High
+10417,Important form data disappears after clicking the submit button,High
+10387,Dashboard widgets load slowly after user login,Medium
+10108,Tooltip is not aligned correctly near the search button,Low
+10599,User is unable to save changes made to the profile,High
+10149,Minor font size mismatch appears in the reports screen,Low
+10005,Non-critical formatting issue is visible in the account section,Low
+10151,Minor UI padding issue appears on the settings screen,Low
+10744,Production service becomes unavailable after submitting the request,Critical
+10693,Critical server error causes the entire dashboard to become unavailable,Critical
+10186,Icon position is slightly incorrect in the login menu,Low
+10523,User is unable to save changes made to the profile,High
+10033,Small spacing problem is visible between upload and menu,Low
+10201,Export operation takes longer than expected for normal data,Medium
+10663,System crashes when processing a large transaction,Critical
+10009,Tooltip is not aligned correctly near the submit button,Low
+10432,Records are duplicated when the user submits the form twice,High
+10339,The navigation filter does not refresh immediately,Medium
+10487,Uploaded file is rejected even though it has a supported format,High
+10493,API returns an incorrect response for valid requests,High
+10762,System crashes when processing a large transaction,Critical
+10050,Minor UI padding issue appears on the login screen,Low
+10013,Non-critical formatting issue is visible in the home section,Low
+10450,Uploaded file is rejected even though it has a supported format,High
+10131,Placeholder text is not centered properly in the submit field,Low
+10020,Minor font size mismatch appears in the payment screen,Low
+10251,Application response becomes slow when loading the reports section,Medium
+10234,Session occasionally expires while navigating between pages,Medium
+10324,Notification is displayed with a significant delay after the action,Medium
+10314,Session occasionally expires while navigating between pages,Medium
+10739,Application crashes during file processing and loses unsaved data,Critical
+10320,Export operation takes longer than expected for normal data,Medium
+10696,System becomes completely unresponsive when the search service starts,Critical
+10797,System becomes completely unresponsive when the navigation service starts,Critical
+10137,Minor font size mismatch appears in the dashboard screen,Low
+10118,Minor font size mismatch appears in the checkout screen,Low
+10457,Uploaded file is rejected even though it has a supported format,High
+10084,Minor UI padding issue appears on the home screen,Low
+10010,A small visual gap appears below the download field,Low
+10709,System crashes when processing a large transaction,Critical
+10263,The admin page takes several seconds to load,Medium
+10607,System becomes completely unresponsive when the login service starts,Critical
+10397,Notification is displayed with a significant delay after the action,Medium
+10399,The navigation dropdown intermittently fails to open,Medium
+10060,A small visual gap appears below the navigation field,Low
+10560,User is unable to save changes made to the profile,High
+10281,The account page takes several seconds to load,Medium
+10174,Placeholder text is not centered properly in the download field,Low
+10794,Critical server error causes the entire dashboard to become unavailable,Critical
+10321,Notification is displayed with a significant delay after the action,Medium
+10553,Records are duplicated when the user submits the form twice,High
+10252,The navigation dropdown intermittently fails to open,Medium
+10716,Production service becomes unavailable after submitting the request,Critical
+10107,Placeholder text is not centered properly in the download field,Low
+10616,Production service becomes unavailable after submitting the request,Critical
+10758,Security vulnerability exposes sensitive user information,Critical
+10046,Icon position is slightly incorrect in the checkout menu,Low
+10736,Security vulnerability exposes sensitive user information,Critical
+10600,User is unable to save changes made to the profile,High
+10241,Session occasionally expires while navigating between pages,Medium
+10032,Small spacing problem is visible between submit and panel,Low
+10265,Search results appear after a noticeable delay,Medium
+10506,Checkout fails when the user submits a valid payment request,High
+10255,The navigation dropdown intermittently fails to open,Medium
+10480,Important form data disappears after clicking the submit button,High
+10317,The profile dropdown intermittently fails to open,Medium
+10421,User cannot reset the password using the registered email,High
+10178,Text color is slightly inconsistent in the payment section,Low
+10453,Login button becomes unresponsive after entering valid credentials,High
+10621,Authentication failure allows access to protected account data,Critical
+10405,User is unable to save changes made to the profile,High
+10798,System crashes when processing a large transaction,Critical
+10595,User cannot reset the password using the registered email,High
+10412,Important form data disappears after clicking the submit button,High
+10071,Icon position is slightly incorrect in the settings menu,Low
+10271,Application response becomes slow when loading the login section,Medium
+10283,Application response becomes slow when loading the home section,Medium
+10583,Important form data disappears after clicking the submit button,High
+10058,Minor font size mismatch appears in the account screen,Low
+10733,Production service becomes unavailable after submitting the request,Critical
+10655,System becomes completely unresponsive when the login service starts,Critical
+10398,The login page takes several seconds to load,Medium
+10337,Search results appear after a noticeable delay,Medium
+10379,The settings filter does not refresh immediately,Medium
+10514,Important form data disappears after clicking the submit button,High
+10742,System crashes when processing a large transaction,Critical
+10040,Placeholder text is not centered properly in the profile field,Low
+10524,API returns an incorrect response for valid requests,High
+10132,A small visual gap appears below the profile field,Low
+10141,Small spacing problem is visible between login and panel,Low
+10544,Checkout fails when the user submits a valid payment request,High
+10580,User cannot reset the password using the registered email,High
+10783,System crashes when processing a large transaction,Critical
+10536,Important form data disappears after clicking the submit button,High
+10645,Payment is completed but the application loses the transaction record,Critical
+10770,Critical server error causes the entire dashboard to become unavailable,Critical
+10167,Tooltip is not aligned correctly near the settings button,Low
+10574,User cannot reset the password using the registered email,High
+10372,Session occasionally expires while navigating between pages,Medium
+10456,Important form data disappears after clicking the submit button,High
+10603,Authentication failure allows access to protected account data,Critical
+10554,API returns an incorrect response for valid requests,High
+10411,Records are duplicated when the user submits the form twice,High
+10068,Minor font size mismatch appears in the account screen,Low
+10296,Notification is displayed with a significant delay after the action,Medium
+10376,Search results appear after a noticeable delay,Medium
+10381,Search results appear after a noticeable delay,Medium
+10104,Minor font size mismatch appears in the reports screen,Low
+10446,Checkout fails when the user submits a valid payment request,High
+10654,Payment is completed but the application loses the transaction record,Critical
+10117,Minor UI padding issue appears on the dashboard screen,Low
+10648,Critical server error causes the entire dashboard to become unavailable,Critical
+10235,The settings page takes several seconds to load,Medium
+10212,Session occasionally expires while navigating between pages,Medium
+10635,Database connection failure prevents the application from starting,Critical
+10380,Export operation takes longer than expected for normal data,Medium
+10443,User is unable to save changes made to the profile,High
+10415,User cannot reset the password using the registered email,High
+10492,User is unable to save changes made to the profile,High
+10694,Application crashes during file processing and loses unsaved data,Critical
+10395,Export operation takes longer than expected for normal data,Medium
+10522,Application displays an incorrect account balance,High
+10116,Text color is slightly inconsistent in the reports section,Low
+10247,Notification is displayed with a significant delay after the action,Medium
+10016,Tooltip is not aligned correctly near the search button,Low
+10665,Authentication failure allows access to protected account data,Critical
+10396,Some records are displayed only after refreshing the page,Medium
+10202,Export operation takes longer than expected for normal data,Medium
+10515,Login button becomes unresponsive after entering valid credentials,High
+10717,Database connection failure prevents the application from starting,Critical
+10128,Minor font size mismatch appears in the admin screen,Low
+10692,System crashes when processing a large transaction,Critical
+10495,User cannot reset the password using the registered email,High
+10094,Minor UI padding issue appears on the home screen,Low
+10768,Application crashes during file processing and loses unsaved data,Critical
+10109,Placeholder text is not centered properly in the upload field,Low
+10238,Search results appear after a noticeable delay,Medium
+10277,Notification is displayed with a significant delay after the action,Medium
+10361,Dashboard widgets load slowly after user login,Medium
+10187,Minor UI padding issue appears on the checkout screen,Low
+10037,Minor alignment issue appears on the dashboard page,Low
+10625,Payment is completed but the application loses the transaction record,Critical
+10644,Payment is completed but the application loses the transaction record,Critical
+10642,Authentication failure allows access to protected account data,Critical
+10041,Placeholder text is not centered properly in the login field,Low
+10747,Payment is completed but the application loses the transaction record,Critical
+10095,Text color is slightly inconsistent in the payment section,Low
+10759,Production service becomes unavailable after submitting the request,Critical
+10226,Search results appear after a noticeable delay,Medium
+10217,The profile filter does not refresh immediately,Medium
+10704,Application crashes during file processing and loses unsaved data,Critical
+10556,User cannot reset the password using the registered email,High
+10591,Checkout fails when the user submits a valid payment request,High
+10406,User is unable to save changes made to the profile,High
+10256,Application response becomes slow when loading the dashboard section,Medium
+10343,Session occasionally expires while navigating between pages,Medium
+10080,Non-critical formatting issue is visible in the checkout section,Low
+10615,Application crashes immediately when opening the home page,Critical
+10541,API returns an incorrect response for valid requests,High
+10220,Application response becomes slow when loading the profile section,Medium
+10082,Non-critical formatting issue is visible in the settings section,Low
+10484,Application displays an incorrect account balance,High
+10307,Notification is displayed with a significant delay after the action,Medium
+10676,Production service becomes unavailable after submitting the request,Critical
+10601,Production service becomes unavailable after submitting the request,Critical
+10718,Critical server error causes the entire dashboard to become unavailable,Critical
+10413,Important form data disappears after clicking the submit button,High
+10036,A small visual gap appears below the payment field,Low
+10714,System crashes when processing a large transaction,Critical
+10240,The navigation dropdown intermittently fails to open,Medium
+10130,Text color is slightly inconsistent in the login section,Low
+10670,Payment is completed but the application loses the transaction record,Critical
+10439,Search returns incorrect results for valid keywords,High
+10792,System becomes completely unresponsive when the save service starts,Critical
+10624,Authentication failure allows access to protected account data,Critical
+10652,Critical server error causes the entire dashboard to become unavailable,Critical
+10552,Search returns incorrect results for valid keywords,High
+10065,Tooltip is not aligned correctly near the settings button,Low
+10649,Authentication failure allows access to protected account data,Critical
+10671,Security vulnerability exposes sensitive user information,Critical
+10639,Database connection failure prevents the application from starting,Critical
+10243,Dashboard widgets load slowly after user login,Medium
+10367,Session occasionally expires while navigating between pages,Medium
+10044,Placeholder text is not centered properly in the save field,Low
+10529,Records are duplicated when the user submits the form twice,High
+10092,Minor font size mismatch appears in the checkout screen,Low
+10153,Minor font size mismatch appears in the settings screen,Low
+10273,Notification is displayed with a significant delay after the action,Medium
+10216,Some records are displayed only after refreshing the page,Medium
+10781,Application crashes during file processing and loses unsaved data,Critical
+10292,Notification is displayed with a significant delay after the action,Medium
+10548,Records are duplicated when the user submits the form twice,High
+10566,Login button becomes unresponsive after entering valid credentials,High
+10518,Application displays an incorrect account balance,High
+10351,Application response becomes slow when loading the profile section,Medium
+10308,Search results appear after a noticeable delay,Medium
+10077,Minor alignment issue appears on the settings page,Low
+10363,The download dropdown intermittently fails to open,Medium
+10787,Application crashes immediately when opening the admin page,Critical
+10727,Application crashes during file processing and loses unsaved data,Critical
+10350,The payment filter does not refresh immediately,Medium
+10637,Security vulnerability exposes sensitive user information,Critical
+10329,Session occasionally expires while navigating between pages,Medium
+10170,Small spacing problem is visible between settings and link,Low
+10182,Non-critical formatting issue is visible in the reports section,Low
+10598,Uploaded file is rejected even though it has a supported format,High
+10194,Small spacing problem is visible between download and button,Low
+10640,Application crashes immediately when opening the account page,Critical
+10198,Minor UI padding issue appears on the reports screen,Low
+10482,Search returns incorrect results for valid keywords,High
+10224,Notification is displayed with a significant delay after the action,Medium
+10448,Application displays an incorrect account balance,High
+10722,Production service becomes unavailable after submitting the request,Critical
+10330,Application response becomes slow when loading the payment section,Medium
+10370,The save dropdown intermittently fails to open,Medium
+10089,Placeholder text is not centered properly in the upload field,Low
+10658,Critical server error causes the entire dashboard to become unavailable,Critical
+10389,Search results appear after a noticeable delay,Medium
+10479,API returns an incorrect response for valid requests,High
+10572,Uploaded file is rejected even though it has a supported format,High
+10403,API returns an incorrect response for valid requests,High
+10673,System crashes when processing a large transaction,Critical
+10708,Application crashes immediately when opening the payment page,Critical
+10678,System becomes completely unresponsive when the payment service starts,Critical
+10618,Database connection failure prevents the application from starting,Critical
+10075,Icon position is slightly incorrect in the dashboard menu,Low
+10048,Small spacing problem is visible between search and icon,Low
+10666,System becomes completely unresponsive when the login service starts,Critical
+10200,Placeholder text is not centered properly in the payment field,Low
+10606,Application crashes during file processing and loses unsaved data,Critical
+10049,Placeholder text is not centered properly in the upload field,Low
+10680,Security vulnerability exposes sensitive user information,Critical
+10114,Placeholder text is not centered properly in the save field,Low
+10699,Application crashes immediately when opening the account page,Critical
+10512,Uploaded file is rejected even though it has a supported format,High
+10003,Non-critical formatting issue is visible in the settings section,Low
+10047,Placeholder text is not centered properly in the upload field,Low
+10236,Export operation takes longer than expected for normal data,Medium
+10175,Tooltip is not aligned correctly near the login button,Low
+10315,Export operation takes longer than expected for normal data,Medium
+10550,Search returns incorrect results for valid keywords,High
+10466,Application displays an incorrect account balance,High
+10507,Checkout fails when the user submits a valid payment request,High
+10679,Security vulnerability exposes sensitive user information,Critical
+10504,Search returns incorrect results for valid keywords,High
+10409,Application displays an incorrect account balance,High
+10462,Application displays an incorrect account balance,High
+10748,Application crashes during file processing and loses unsaved data,Critical
+10511,Login button becomes unresponsive after entering valid credentials,High
+10564,Uploaded file is rejected even though it has a supported format,High
+10045,Text color is slightly inconsistent in the payment section,Low
+10434,Application displays an incorrect account balance,High
+10244,The search filter does not refresh immediately,Medium
+10349,Application response becomes slow when loading the settings section,Medium
+10111,Text color is slightly inconsistent in the checkout section,Low
+10207,Dashboard widgets load slowly after user login,Medium
+10605,Security vulnerability exposes sensitive user information,Critical
+10473,Important form data disappears after clicking the submit button,High
+10027,Text color is slightly inconsistent in the account section,Low
+10628,System crashes when processing a large transaction,Critical
+10565,Login button becomes unresponsive after entering valid credentials,High
+10528,Checkout fails when the user submits a valid payment request,High
+10789,Authentication failure allows access to protected account data,Critical
+10408,Application displays an incorrect account balance,High
+10067,Small spacing problem is visible between download and field,Low
+10223,Application response becomes slow when loading the dashboard section,Medium
+10268,Dashboard widgets load slowly after user login,Medium
+10006,Icon position is slightly incorrect in the settings menu,Low
+10272,Session occasionally expires while navigating between pages,Medium
+10754,Application crashes immediately when opening the profile page,Critical
+10474,Checkout fails when the user submits a valid payment request,High
+10617,Security vulnerability exposes sensitive user information,Critical
+10245,Session occasionally expires while navigating between pages,Medium
+10419,Records are duplicated when the user submits the form twice,High
+10581,User cannot reset the password using the registered email,High
+10622,Payment is completed but the application loses the transaction record,Critical
+10148,Text color is slightly inconsistent in the checkout section,Low
+10002,Non-critical formatting issue is visible in the admin section,Low
+10136,Tooltip is not aligned correctly near the submit button,Low
+10192,Icon position is slightly incorrect in the login menu,Low
+10444,Checkout fails when the user submits a valid payment request,High
+10537,Uploaded file is rejected even though it has a supported format,High
+10555,User cannot reset the password using the registered email,High
+10416,User is unable to save changes made to the profile,High
+10441,Application displays an incorrect account balance,High
+10686,Application crashes during file processing and loses unsaved data,Critical
+10267,Search results appear after a noticeable delay,Medium
+10587,Important form data disappears after clicking the submit button,High
+10295,Search results appear after a noticeable delay,Medium
+10734,Production service becomes unavailable after submitting the request,Critical
+10489,Checkout fails when the user submits a valid payment request,High
+10377,The settings filter does not refresh immediately,Medium
+10559,Application displays an incorrect account balance,High
+10122,Placeholder text is not centered properly in the save field,Low
+10530,Records are duplicated when the user submits the form twice,High
+10429,Application displays an incorrect account balance,High
+10203,The save filter does not refresh immediately,Medium
+10737,Authentication failure allows access to protected account data,Critical
+10018,A small visual gap appears below the settings field,Low
+10481,Uploaded file is rejected even though it has a supported format,High
+10521,Checkout fails when the user submits a valid payment request,High
+10567,User cannot reset the password using the registered email,High
+10025,Icon position is slightly incorrect in the home menu,Low
+10021,Minor alignment issue appears on the payment page,Low
+10773,System becomes completely unresponsive when the login service starts,Critical
+10726,Security vulnerability exposes sensitive user information,Critical
+10356,Session occasionally expires while navigating between pages,Medium
+10623,Payment is completed but the application loses the transaction record,Critical
+10703,Database connection failure prevents the application from starting,Critical
+10184,A small visual gap appears below the settings field,Low
+10172,Tooltip is not aligned correctly near the submit button,Low
+10208,Dashboard widgets load slowly after user login,Medium
+10698,System becomes completely unresponsive when the navigation service starts,Critical
+10189,Non-critical formatting issue is visible in the checkout section,Low
+10420,Important form data disappears after clicking the submit button,High
+10055,Small spacing problem is visible between search and dropdown,Low
+10575,User cannot reset the password using the registered email,High
+10741,Authentication failure allows access to protected account data,Critical
+10213,Session occasionally expires while navigating between pages,Medium
+10799,Security vulnerability exposes sensitive user information,Critical
+10248,Application response becomes slow when loading the settings section,Medium
+10547,API returns an incorrect response for valid requests,High
+10730,System crashes when processing a large transaction,Critical
+10169,Minor font size mismatch appears in the home screen,Low
+10012,Minor alignment issue appears on the home page,Low
+10431,User is unable to save changes made to the profile,High
+10007,Minor alignment issue appears on the profile page,Low
+10062,Tooltip is not aligned correctly near the profile button,Low
+10298,Dashboard widgets load slowly after user login,Medium
+10588,Search returns incorrect results for valid keywords,High
+10684,Payment is completed but the application loses the transaction record,Critical
+10777,Application crashes immediately when opening the reports page,Critical
+10144,A small visual gap appears below the login field,Low
+10590,Search returns incorrect results for valid keywords,High
+10728,Production service becomes unavailable after submitting the request,Critical
+10712,Production service becomes unavailable after submitting the request,Critical
+10242,The settings page takes several seconds to load,Medium
+10646,Production service becomes unavailable after submitting the request,Critical
+10656,Production service becomes unavailable after submitting the request,Critical
+10165,Minor alignment issue appears on the account page,Low
+10193,Small spacing problem is visible between navigation and menu,Low
+10123,Small spacing problem is visible between download and panel,Low
+10219,The admin page takes several seconds to load,Medium
+10287,Application response becomes slow when loading the login section,Medium
+10328,The navigation dropdown intermittently fails to open,Medium
+10383,Export operation takes longer than expected for normal data,Medium
+10472,User cannot reset the password using the registered email,High
+10019,Minor alignment issue appears on the home page,Low
+10346,The login page takes several seconds to load,Medium
+10647,Authentication failure allows access to protected account data,Critical
+10034,Minor UI padding issue appears on the admin screen,Low
+10767,Production service becomes unavailable after submitting the request,Critical
+10585,Login button becomes unresponsive after entering valid credentials,High
+10795,System becomes completely unresponsive when the search service starts,Critical
+10426,API returns an incorrect response for valid requests,High
+10659,Production service becomes unavailable after submitting the request,Critical
+10533,Checkout fails when the user submits a valid payment request,High
+10166,Non-critical formatting issue is visible in the dashboard section,Low
+10539,Important form data disappears after clicking the submit button,High
+10638,System crashes when processing a large transaction,Critical
+10657,System becomes completely unresponsive when the login service starts,Critical
+10400,Notification is displayed with a significant delay after the action,Medium
+10586,User cannot reset the password using the registered email,High
+10197,Non-critical formatting issue is visible in the checkout section,Low
+10452,Application displays an incorrect account balance,High
+10391,Notification is displayed with a significant delay after the action,Medium
+10500,Search returns incorrect results for valid keywords,High
+10257,Application response becomes slow when loading the home section,Medium
+10477,User is unable to save changes made to the profile,High
+10221,Some records are displayed only after refreshing the page,Medium
+10345,The profile page takes several seconds to load,Medium
+10371,Session occasionally expires while navigating between pages,Medium
+10332,Some records are displayed only after refreshing the page,Medium
+10150,Placeholder text is not centered properly in the payment field,Low
+10188,Tooltip is not aligned correctly near the navigation button,Low
+10218,Search results appear after a noticeable delay,Medium
+10113,Small spacing problem is visible between search and dropdown,Low
+10093,Small spacing problem is visible between upload and dropdown,Low
+10353,The download dropdown intermittently fails to open,Medium
+10764,Security vulnerability exposes sensitive user information,Critical
+10259,Dashboard widgets load slowly after user login,Medium
+10161,Minor UI padding issue appears on the account screen,Low
+10368,The settings page takes several seconds to load,Medium
+10589,Uploaded file is rejected even though it has a supported format,High
+10059,Icon position is slightly incorrect in the settings menu,Low
+10592,Important form data disappears after clicking the submit button,High
+10540,Search returns incorrect results for valid keywords,High
+10780,Payment is completed but the application loses the transaction record,Critical
+10378,Search results appear after a noticeable delay,Medium
+10069,Non-critical formatting issue is visible in the checkout section,Low
+10532,Checkout fails when the user submits a valid payment request,High
+10393,Application response becomes slow when loading the home section,Medium
+10672,Database connection failure prevents the application from starting,Critical
+10124,Tooltip is not aligned correctly near the profile button,Low
+10008,A small visual gap appears below the settings field,Low
+10488,Application displays an incorrect account balance,High
+10120,Minor font size mismatch appears in the settings screen,Low
+10447,Records are duplicated when the user submits the form twice,High
